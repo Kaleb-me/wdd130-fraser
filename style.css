@@ -1,3 +1,65 @@
 /* Font */
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
+h1, h2, h3 {
+    font-family: "Inter";
+    font-weight: bold;
+    color: #F97316;
+    text-shadow: 2px 2px 1px #1F3A5F;
+}
+
+body {
+    background-color: #6B7280;
+}
+
+a, p {
+    text-decoration: none;
+    font-family: "Inter";
+}
+
+header {
+    background-color: white;
+    display: grid;
+    border: solid 3px #06B6D4;
+    grid-template-columns: 1fr 6fr;
+
+}
+
+
+header img {
+    width: 150px;
+    margin: 5px 5px 5px 5px;
+    grid-column: 1/2;
+}
+
+header nav {
+    grid-column: 2/3;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+header a {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #F97316;
+    text-shadow: 1px 1px 1px #1F3A5F;
+
+}
+
+#hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 2fr 2fr 1fr;
+    margin: 6em 0 6em 0;
+}
+
+#hero img {
+    max-width: 500px;
+    grid-area: 1/2/4/3;
+}
+
+#hero h1 {
+    font-size: 3em;
+
+}
