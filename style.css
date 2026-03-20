@@ -1,42 +1,57 @@
 /* Font */
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
+html {
+    background-color: #1F3A5F;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
 h1, h2, h3 {
     font-family: "Inter";
     font-weight: bold;
     color: #F97316;
-    text-shadow: 2px 2px 1px #1F3A5F;
+    text-shadow: 2px 2px 1px #06B6D4;
 }
 
 body {
-    background-color: #6B7280;
+    background: white;
+    max-width: 1000px;
+    margin: -25px auto;
 }
 
 a, p {
     text-decoration: none;
     font-family: "Inter";
+    color: #1F3A5F;
 }
 
 header {
-    background-color: white;
+    background-color: #6B7280;
     display: grid;
-    border: solid 3px #06B6D4;
+    border: solid 3px #1F3A5F;
     grid-template-columns: 1fr 6fr;
-
+    margin: 25px 10px 0 10px;
+    box-shadow: #06B6D4 2px 2px 6px;
 }
 
-
 header img {
-    width: 150px;
-    margin: 5px 5px 5px 5px;
+    width: 125px;
     grid-column: 1/2;
+    margin: 0 auto;
+    justify-content: center;
+    align-content: center;
 }
 
 header nav {
     grid-column: 2/3;
     display: flex;
     justify-content: space-around;
-    align-items: center;
+
 }
 
 header a {
@@ -44,22 +59,59 @@ header a {
     font-weight: bold;
     color: #F97316;
     text-shadow: 1px 1px 1px #1F3A5F;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
 
 }
 
 #hero {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    grid-template-rows: 2fr 2fr 1fr;
-    margin: 6em 0 6em 0;
+    margin: 5em 1em 5em 1em;
+    background: white;
 }
 
 #hero img {
     max-width: 500px;
     grid-area: 1/2/4/3;
+    box-shadow: #06B6D4 2px 2px 6px;
+    float: right;
+
 }
 
 #hero h1 {
-    font-size: 3em;
+    font-size: 4em;
+    padding: 0 1em 0 0;
+}
 
+#hero p {
+    font-size: 1.25em;
+    padding: 1em 2em 1em 0;
+}
+
+#hero a {
+    justify-self: center;
+    align-content: center;
+    margin-right: 2em;
+}
+
+#hero button {
+    width: 150px;
+    height: 40px;
+    background-color: #06B6D4;
+    border: #06B6D4 solid 2px;
+    border-radius: 25px;
+    color: white;
+    font-size: 20px;
+    box-shadow: #1F3A5F 3px 3px 4px;
+}
+
+#intro {
+    margin: 0 20px 0 20px;
+    font-size: 20px;
+}
+
+#intro p {
+    margin: 10px 0 10px 0;
 }
