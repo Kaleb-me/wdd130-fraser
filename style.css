@@ -21,7 +21,7 @@ h1, h2, h3 {
 body {
     background: white;
     max-width: 1000px;
-    margin: -25px auto;
+    margin: 20px auto;
 }
 
 a, p {
@@ -30,45 +30,49 @@ a, p {
     color: #1F3A5F;
 }
 
-header {
+header, footer {
     background-color: #6B7280;
-    display: grid;
     border: solid 3px #1F3A5F;
-    grid-template-columns: 1fr 6fr;
-    margin: 25px 10px 0 10px;
+    margin: 0px 10px 0 10px;
     box-shadow: #06B6D4 2px 2px 6px;
 }
+
+header {
+    display: grid;
+    grid-template-columns: 1fr 6fr;
+}
+
 
 header img {
     width: 125px;
     grid-column: 1/2;
-    margin: 0 auto;
-    justify-content: center;
-    align-content: center;
+
 }
 
 header nav {
     grid-column: 2/3;
     display: flex;
     justify-content: space-around;
+    align-items: center;
+
 
 }
 
-header a {
+header a, footer p {
     font-size: 1.5em;
     font-weight: bold;
     color: #F97316;
     text-shadow: 1px 1px 1px #1F3A5F;
     display: flex;
     justify-content: space-around;
-    align-items: center;
+    align-content: center;
 
 }
 
 #hero {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    margin: 5em 1em 5em 1em;
+    padding: 5em 1em 5em 1em;
     background: white;
 }
 
@@ -114,4 +118,10 @@ header a {
 
 #intro p {
     margin: 10px 0 10px 0;
+}
+
+footer {
+    height: 50px;
+    align-content: center;
+    margin-top: 20px;
 }
